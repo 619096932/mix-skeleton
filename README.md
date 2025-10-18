@@ -30,6 +30,23 @@ MixPHP 开发指南：http://doc.mixphp.cn
 composer create-project --prefer-dist mix/mix-skeleton mix 2.1.*
 ```
 
+## PHP cURL 示例
+
+`examples/curl_example.php` 提供了一个完整的 cURL 使用示例，覆盖以下场景：
+
+- 基础与带参数的 GET 请求
+- 发送 JSON 与表单数据的 POST 请求
+- 自定义请求头、响应解析
+- 错误处理、超时控制以及 SSL 证书验证选项
+
+运行示例：
+
+```shell
+php examples/curl_example.php --run [--skip-slow]
+```
+
+> 可选参数 `--skip-slow` 用于跳过演示超时控制的请求。运行脚本时请确保当前环境可以访问互联网。
+
 ## License
 
 Apache License Version 2.0, http://www.apache.org/licenses/
